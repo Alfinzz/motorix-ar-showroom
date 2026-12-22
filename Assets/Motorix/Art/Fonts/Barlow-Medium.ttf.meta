@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 7750e9750f8059dab9d42a1c0097004e
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  includeFontData: 1
+  fontNames:
+  - Barlow Medium
+  fallbackFontReferences: []

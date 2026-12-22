@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "MOTORIX: Build Android APK",
+            "type": "process",
+            "command": "C:\\6000.3.29f1\\Editor\\Unity.exe",
+            "args": [
+                "-batchmode",
+                "-quit",
+                "-projectPath",
+                "${workspaceFolder}",
+                "-buildTarget",
+                "Android",
+                "-executeMethod",
+                "Motorix.Editor.ProjectGenerator.BuildAndroid",
+                "-logFile",
+                "${workspaceFolder}\\Logs\\motorix-android.log"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

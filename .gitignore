@@ -1,0 +1,14 @@
+/Library/
+/Logs/
+/Temp/
+/.utmp/
+/UserSettings/
+/Builds/
+/obj/
+/*.csproj
+/*.slnx
+/Assets/Resources/VuforiaConfiguration.asset
+/Assets/Resources/VuforiaConfiguration.asset.meta
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+/Packages/com.ptc.vuforia.engine-11.4.4.tgz

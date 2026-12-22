@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: bd38d4f6faf256b1ae0dd5938f23a002
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  includeFontData: 1
+  fontNames:
+  - Barlow Condensed Bold
+  fallbackFontReferences: []

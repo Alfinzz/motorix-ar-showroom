@@ -1,0 +1,11 @@
+{
+    "name": "Motorix.Runtime",
+    "references": ["UnityEngine.UI", "Unity.InputSystem"],
+    "versionDefines": [
+        {
+            "name": "com.ptc.vuforia.engine",
+            "expression": "[11.4.4]",
+            "define": "MOTORIX_VUFORIA"
+        }
+    ]
+}
